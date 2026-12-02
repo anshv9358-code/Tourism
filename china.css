@@ -26,6 +26,7 @@ nav {position: fixed;
   top: 0;
   left: 0;
   width: 100%;
+  z-index : 100;
   padding: 18px 36px;
   display: flex;
   justify-content: space-between;
@@ -86,18 +87,6 @@ nav {position: fixed;
   font-size: clamp(1rem, 1.6vw, 1.15rem);
   max-width: 48ch;
   line-height: 1.6;}
-.scroll-cue {
-  position: absolute;
-  right: 36px;
-  bottom: 32px;
-  z-index: 2;
-  display: flex;
-  align-items: center;
-  gap: 0.6rem;}
-.scroll-cue .line {
-  width: 1px;
-  height: 34px;
-  background: rgba(230,226,212,0.6);}
 
 .intro {
   padding: clamp(4rem, 10vh, 7rem) clamp(1.2rem, 4vw, 3.2rem);
