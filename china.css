@@ -84,7 +84,6 @@ nav {position: fixed;
 .hero p {
   color: #e6e2d4;
   font-size: clamp(1rem, 1.6vw, 1.15rem);
-  max-width: 48ch;
   line-height: 1.6;}
 
 .intro {
@@ -158,11 +157,6 @@ footer {
   flex-wrap: wrap;
   gap: 16px;
   font-size: 14px;
-  color: #8a9690;
-  max-width: 1100px;
-  margin-left: auto;
-  margin-right: auto;}
+  color: #8a9690;}
 .foot-links { display: flex; gap: 1.6rem; }
 .foot-links a:hover { color: var(--mist); }
-
-:focus-visible { outline: 2px solid var(--amber); outline-offset: 3px; }
